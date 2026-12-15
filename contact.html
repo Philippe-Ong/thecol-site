@@ -20,7 +20,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/web/montagne.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/web/icon-192.png">
   <link rel="apple-touch-icon" href="assets/web/icon-192.png">
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=9">
 </head>
 <body>
 
@@ -53,21 +53,16 @@
   <main id="main-content">
     <!-- ======================= En-tête de page ======================= -->
     <section class="page-hero">
-      <div class="hero-mountain" aria-hidden="true"></div>
       <div class="wrap">
-        <span class="overline">
-          <svg width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><g fill="currentColor"><path d="M2 16C8 14 16 9 26 2" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/><ellipse cx="8" cy="11" rx="4.5" ry="2.2" transform="rotate(-30 8 11)"/><ellipse cx="15" cy="7.5" rx="4.5" ry="2.2" transform="rotate(-30 15 7.5)"/><ellipse cx="22" cy="4" rx="4.5" ry="2.2" transform="rotate(-30 22 4)"/></g></svg>
-          On vous écoute
-        </span>
         <h1>Contactez-nous</h1>
         <p class="lead">Vous souhaitez nous dire un petit quelque chose&nbsp;? C'est par ici.</p>
       </div>
     </section>
 
     <!-- ======================= Formulaire ======================= -->
-    <section class="section tight" style="padding-top: 20px;">
+    <section class="section tight flush-top">
       <div class="wrap contact-grid">
-        <form class="form-card reveal" id="contact-form">
+        <form class="form-card" id="contact-form">
           <div class="form-row">
             <div class="field">
               <label for="f-nom">Nom <span>*</span></label>
@@ -104,7 +99,7 @@
         </form>
 
         <div>
-          <div class="aside-card reveal d1">
+          <div class="aside-card">
             <h3>Nous joindre directement</h3>
             <p>Question, idée de nouveau point de vente, envie de devenir distributeur&nbsp;: on vous répond avec plaisir.</p>
             <a class="contact-line" href="mailto:contact@thecol.com">
@@ -121,9 +116,9 @@
             </span>
           </div>
 
-          <div class="aside-card reveal d2" style="background: var(--mint-soft);">
+          <div class="aside-card alt">
             <h3>Distributeurs</h3>
-            <p>Vous êtes déjà distributeur&nbsp;? Envoyez votre commande directement par e-mail à <a href="mailto:contact@thecol.com" style="color:var(--green-700);font-weight:600;">contact@thecol.com</a>.</p>
+            <p>Vous êtes déjà distributeur&nbsp;? Envoyez votre commande directement par e-mail à <a href="mailto:contact@thecol.com">contact@thecol.com</a>.</p>
           </div>
         </div>
       </div>
@@ -132,11 +127,10 @@
     <!-- ======================= CGV ======================= -->
     <section class="section tight" id="cgv">
       <div class="wrap">
-        <div class="section-head reveal">
-          <span class="overline">Bon à savoir</span>
+        <div class="section-head">
           <h2>Conditions générales de vente</h2>
         </div>
-        <div class="cgv-list reveal">
+        <div class="cgv-list">
           <details class="faq">
             <summary>Prix <span class="faq-plus">+</span></summary>
             <div class="faq-body"><p>Les prix indiqués sur ce site (page «&nbsp;Nos produits&nbsp;») sont affichés en francs suisses, montants nets, TVA incluse. Les prix pratiqués via notre boutique en ligne (Odoo) sont identiques et confirmés au moment du paiement.</p></div>
@@ -171,7 +165,6 @@
   </main>
 
   <footer class="site-footer">
-    <div class="mountain" aria-hidden="true"></div>
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">

@@ -168,8 +168,10 @@ python tools/build_webp.py
 
 ## Structure
 
-- `css/style.css` — feuille de style unique (palette : `#29a151`, `#49bd58`, menthe `#dbfee0` ;
-  variables accessibles `--btn-grad-from`, `--btn-grad-to`, `--badge-red`, `--focus-ring`)
+- `css/style.css` — feuille de style unique, version sobre : aplats sans dégradé ni ombre décorative,
+  vert sapin `--ink` (#163a25), vert bouton `--green` (#1e7a43), fond alterné `--glacier` (#edf2ee).
+  Chaque saveur a son aplat (`--hibiscus-bg`, `--mures-bg`, `--sureau-bg`, `--herbes-bg`, `--poire-bg`),
+  sa couleur de texte sur l'aplat (`--*-fg`) et sa teinte lisible sur blanc (`--hibiscus`, etc.)
 - `js/main.js` — menu mobile, aria-current, animations au scroll, données + filtres des points de
   vente, module carte (gated par `window.THECOL_GEO`), formulaire de contact, panier (localStorage,
   mailto), piège de focus et inert
@@ -177,7 +179,8 @@ python tools/build_webp.py
   SVG simplifiés des 26 cantons, coordonnées des 27 localités, ancres de labels, zoom.viewBox
   pour le cadre de l'inset Fribourg). Généré par `tools/build_map.py` à partir de
   « Suisse cantons.svg » (Pymouss44, CC BY-SA 4.0)
-- `assets/fonts/` — polices auto-hébergées (Fraunces pour les titres, Outfit pour le texte)
+- `assets/fonts/` — polices auto-hébergées : Familjen Grotesk pour tout le site statique ;
+  Fraunces et Outfit restent utilisées par les fichiers `odoo/`
 - `assets/web/` — images optimisées (JPEG/PNG + WebP), icônes
 - `robots.txt` / `sitemap.xml` — SEO (pointent vers l'URL temporaire GitHub Pages)
 - `tools/` — utilitaires Python (validation `validate_site.py`, images WebP `build_webp.py`,
