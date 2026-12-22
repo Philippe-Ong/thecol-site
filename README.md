@@ -141,10 +141,11 @@ Il vérifie :
   - Tailles variables pour les photos de contenu (600–720 px / 1100–1280 px)
 - Les originaux JPEG/PNG sont conservés comme fallback.
 - Les petits fichiers (icônes, cut-*.png, logo-header, photos d'équipe) ne sont pas convertis.
-- Le visuel de bouteille de l'accueil est `hero-hibiscus-ai.webp`, avec
-  `hero-hibiscus-ai.png` en secours, tous deux détourés sur fond transparent.
-  La génération suit la référence `produit-hibiscus.jpg` choisie par l'utilisateur.
-  La consigne complète figure dans `tools/hero-image-ai.md`.
+- Le visuel de bouteille de l'accueil est `hero-mures-50.webp`, avec
+  `hero-mures-50.png` en secours, tous deux détourés sur fond transparent.
+  Il vient du rendu 3D sans fond `Mures_50cl_condensation.png`, recadré et réduit à 1400 px de haut.
+- L'ancien visuel Hibiscus reste disponible dans `hero-hibiscus-ai.*`.
+  Sa consigne de génération figure dans `tools/hero-image-ai.md`.
 - La version Blender antérieure reste disponible dans `hero-hibiscus-3d.*`.
   Pour régénérer cette version 3D, ouvrir une copie du modèle dans Blender en arrière-plan,
   exécuter `tools/render_hero.py --final`, puis `python tools/export_hero.py`.
